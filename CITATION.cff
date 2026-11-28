@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use ctrl+elec or the Motor Control University tutorials, please cite it as below."
+type: software
+title: "ctrl + elec: embedded advanced control of synchronous motors (Motor Control University)"
+authors:
+  - family-names: Delpoux
+    given-names: Romain
+    affiliation: "Laboratoire Ampère UMR CNRS 5005, INSA Lyon, France"
+  - family-names: Kerhuel
+    given-names: Lubin
+    affiliation: "Microchip Technology Inc."
+url: "https://ctrl-elec.fr"
+repository-code: "https://github.com/rdelpoux/ctrl-elec"
+license: GPL-3.0
+date-released: 2023-09-19
+doi: 10.5281/zenodo.24636948
+keywords:
+  - PMSM
+  - motor control
+  - field oriented control
+  - field weakening
+  - LMI
+  - rapid control prototyping
+  - embedded systems
+  - Simulink

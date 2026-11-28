@@ -1,0 +1,53 @@
+{
+  "title": "ctrl + elec: embedded advanced control of synchronous motors (Motor Control University)",
+  "upload_type": "software",
+  "language": "eng",
+  "access_right": "open",
+  "license": "GPL-3.0",
+  "description": "<p>The <b>ctrl+elec</b> project develops embedded advanced control strategies for synchronous motors, from surface-mounted permanent magnet motors to reluctance motors. This repository contains the Simulink models, MATLAB scripts and documentation used in the <b>Motor Control University</b>: step-by-step tutorials (vector control / field-oriented control, field weakening, six-step, sliding mode, LMI-based regional pole placement, data logging) running in real time on Microchip dsPIC33 and SAM E54 motor-control development boards, with automatic code generation from Simulink.</p><p>Companion website: <a href=\"https://ctrl-elec.fr\">https://ctrl-elec.fr</a> &mdash; Wiki: <a href=\"https://github.com/rdelpoux/ctrl-elec/wiki\">https://github.com/rdelpoux/ctrl-elec/wiki</a> &mdash; YouTube: <a href=\"https://www.youtube.com/@ctrl_elec\">@ctrl_elec</a>.</p>",
+  "creators": [
+    {
+      "name": "Delpoux, Romain",
+      "affiliation": "Laboratoire Ampère UMR CNRS 5005, INSA Lyon, Université de Lyon, France"
+    },
+    {
+      "name": "Kerhuel, Lubin",
+      "affiliation": "Microchip Technology Inc."
+    }
+  ],
+  "keywords": [
+    "PMSM",
+    "synchronous motor",
+    "motor control",
+    "field oriented control",
+    "field weakening",
+    "sliding mode control",
+    "LMI",
+    "rapid control prototyping",
+    "embedded systems",
+    "automatic code generation",
+    "Simulink",
+    "dsPIC33",
+    "Motor Control University"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://ctrl-elec.fr",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/rdelpoux/ctrl-elec/wiki",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://fr.mathworks.com/matlabcentral/fileexchange/135637-ctrl-elec",
+      "relation": "isIdenticalTo",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
+}
