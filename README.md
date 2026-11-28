@@ -1,6 +1,7 @@
 # ctrl + elec
 [<img src="img/logo.png"/>](https://www.ctrl-elec.fr/)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24636948.svg)](https://doi.org/10.5281/zenodo.24636948)
 [![View ctrl-elec on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://fr.mathworks.com/matlabcentral/fileexchange/135637-ctrl-elec)
 
 The **ctrl+elec** project focuses on the development of **embedded advanced control strategies for synchronous motors**, ranging from surface-mounted permanent magnet motors to reluctance motors. For more information, visit [www.ctrl-elec.fr](https://www.ctrl-elec.fr/).
@@ -13,6 +14,16 @@ The **ctrl+elec** project focuses on the development of **embedded advanced cont
   *(Romain.Delpoux@insa-lyon.fr)*  
 - **Lubin KERHUEL** – PhD, Microchip Technology Inc.  
   *(Lubin.Kerhuel@microchip.com)*
+
+---
+
+## How to cite
+
+If you use ctrl+elec or the Motor Control University tutorials, please cite:
+
+> R. Delpoux and L. Kerhuel, *ctrl + elec: embedded advanced control of synchronous motors (Motor Control University)*, Zenodo, 2023–2026. https://doi.org/10.5281/zenodo.24636948
+
+See also `CITATION.cff` (GitHub "Cite this repository" button).
 
 ---
 

@@ -4,13 +4,13 @@
 
 ## 1. Introduction
 
-The work presents a methodology for a faster development of observers.  On board real-time high frequency measurements are logged and used as  inputs to validate an open-loop observer in an offline simulation. It  allows embedded implementation constraints to be taken into account as  early as possible in the development process. The proposed method  facilitates and speeds up the design procedure compared to on-board  validation, which often involves trial and error gain tuning **(Alhaj2024_Electrimacs)**. For further informations visits the page [MCU PMSM observer design](https://ctrl-elec.fr/mcu_electric_motor_avanced_control_sensorless.html) 
+The work presents a methodology for a faster development of observers.  On-board real-time high frequency measurements are logged and used as  inputs to validate an open-loop observer in an offline simulation. It  allows embedded implementation constraints to be taken into account as  early as possible in the development process. The proposed method  facilitates and speeds up the design procedure compared to on-board  validation, which often involves trial and error gain tuning **(Alhaj2024_Electrimacs)**. For further information, visit the page [MCU PMSM observer design](https://ctrl-elec.fr/mcu_electric_motor_avanced_control_sensorless.html) 
 
 ## 2. SUGGESTED DEMONSTRATION REQUIREMENTS
 
 ### 2.1 MATLAB Model Required for the Demonstration
 
-- MATLAB model can be cloned or downloaded as zip file from the Github repository ([link](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/vectorControl)).
+- MATLAB model can be cloned or downloaded as a zip file from the GitHub repository ([link](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/vectorControl)).
 
 ### 2.2 Software Tools Used for Testing the MATLAB/Simulink Model
 
@@ -20,7 +20,7 @@ The work presents a methodology for a faster development of observers.  On board
 
 
 
-- [Matlab R2023a](https://fr.mathworks.com/) and [Mplab Device Block for Simulink (v3.50.34b)](https://fr.mathworks.com/matlabcentral/fileexchange/71892-mplab-device-blocks-for-simulink-dspic-pic32-and-sam-mcu)
+- [MATLAB R2023a](https://fr.mathworks.com/) and [MPLAB Device Block for Simulink (v3.50.34b)](https://fr.mathworks.com/matlabcentral/fileexchange/71892-mplab-device-blocks-for-simulink-dspic-pic32-and-sam-mcu)
 
 [<img src="./../../img/vectorControl/Matlab_Logo.png"/>](https://fr.mathworks.com/)[<img src="./../../img/vectorControl/mplab-deviceblocksforsimulink-whitebackground.png"/>](https://fr.mathworks.com/matlabcentral/fileexchange/71892-mplab-device-blocks-for-simulink-dspic-pic32-and-sam-mcu)
 
@@ -52,7 +52,7 @@ The example can be used with different motors, including
 
 ## 3. Getting Started
 
-To evaluate the efficiency of the different observer available in the literature, on board real-time high frequency measurements are logged using the industrial benchmark from the literature **(Glumineau2015)**:
+To evaluate the efficiency of the different observers available in the literature, on-board real-time high frequency measurements are logged using the industrial benchmark from the literature **(Glumineau2015)**:
 
 ### ![](https://ctrl-elec.fr/img/AdvancedControl/Observer/referenceTrajectory.png)
 
@@ -62,26 +62,26 @@ For this purpose, a test bench with two motors, mechanically connected by their 
 
 ![](https://ctrl-elec.fr/img/education/banc.JPG)
 
-One motor plays the sources, while the second play the load, then 2 [dsPIC33CK LVMC](https://www.microchip.com/en-us/development-tool/dm330031) board are required for this tutorial. The following programs can be flashed into the board
+One motor plays the source, while the second plays the load, so 2 [dsPIC33CK LVMC](https://www.microchip.com/en-us/development-tool/dm330031) boards are required for this tutorial. The following programs can be flashed into the board
 
 - Motor 1: [MCU_PMSM1_Trajectoire_dsPIC33CK_LVM.slx](https://github.com/rdelpoux/ctrl-elec/blob/main/MCU/dataLogging/MCU_PMSM1_Trajectoire_dsPIC33CK_LVM.slx)
 - Motor 2: [MCU_PMSM2_Load_dsPIC33CK_LVMC.slx](https://github.com/rdelpoux/ctrl-elec/blob/main/MCU/dataLogging/MCU_PMSM2_Load_dsPIC33CK_LVMC.slx)
 
-Both code works as described in the tutorial [MATLAB dsPIC33CK LVMC board - FOC Tutorial](https://github.com/rdelpoux/ctrl-elec/blob/main/MCU/vectorControl/README.md).
+Both codes work as described in the tutorial [MATLAB dsPIC33CK LVMC board - FOC Tutorial](https://github.com/rdelpoux/ctrl-elec/blob/main/MCU/vectorControl/README.md).
 
-In order to synchronize both motor and play the load with the second board, a serial link between both demo board must be plugged. For this purpose, **mikroBUS B** on both board are used.  As shown on the figure below, **RX** (resp. **TX**) board 1 is connected to **TX** (resp. **RX**) board 2, and the **GND** must be linked.
+In order to synchronize both motors and play the load with the second board, a serial link between both demo boards must be plugged. For this purpose, **mikroBUS B** on both boards are used.  As shown on the figure below, **RX** (resp. **TX**) board 1 is connected to **TX** (resp. **RX**) board 2, and the **GND** must be linked.
 
-**Be careful, if large load are applied, it must be require to connect a chopper on DC bus to avoide over-voltages due to braking. **
+**Be careful, if large loads are applied, it may be required to connect a chopper on the DC bus to avoid over-voltages due to braking. **
 
 ![](./../../img/dataLogging/BoardSerial.jpg)
 
-Once both code are are flashed into the board :
+Once both codes are flashed into the boards:
 
 1. On board 2, the potentiometer is used to define the load reference in the range [0 imax] (in A).
 2. Activate board 2: press **S1** followed by **S2** (both once) to start the code and select the load control mode. Board 2 is waiting for the signal of board 1 to play the load
 3. On board 1, the potentiometer is used to define the speed reference in the range [0 ommax] (in rad).
 4. Activate board 1: press **S1** followed by **S2** (both once) to start the code and select the speed control mode. Board 2 is waiting for the signal of board 1 to play the load
-5. If the board are correctly connected together, the LED **LD11** lights up when the 
+5. If the boards are correctly connected together, the LED **LD11** lights up when the 
 
 ## 4. Real-time high frequency data logging
 
@@ -99,9 +99,9 @@ On the port window :
 
 1. Change baudrate to 4000000
 2. Select the port as the port corresponding to the FTDI cable. 
-3. Select DTR/DSR in the Hadware Flow Control 
+3. Select DTR/DSR in the Hardware Flow Control 
 
-as represented on figure below 
+as represented in the figure below: 
 
 ![](./../../img/dataLogging/RealTerm1.png)
 
@@ -125,7 +125,7 @@ TBD
 
 ### 4.4. Data Simulation
 
-When the data have the correct format, it is possible to play the logged data from Simulink. For this purpose, a Simulink file is available on-line:  [MCU_loggedData_dsPIC33CK_LVMC.slx](https://github.com/rdelpoux/ctrl-elec/blob/main/MCU/dataLogging/MCU_loggedData_dsPIC33CK_LVMC.slx). The Simulink file come with a set of data: [Sim_MCU_dataSet.mat](https://github.com/rdelpoux/ctrl-elec/blob/main/MCU/dataLogging/Sim_MCU_dataSet.mat)  to be played, in case your own data are not available. It allows the test of different observers without the need of hardware setup. 
+When the data have the correct format, it is possible to play the logged data from Simulink. For this purpose, a Simulink file is available on-line:  [MCU_loggedData_dsPIC33CK_LVMC.slx](https://github.com/rdelpoux/ctrl-elec/blob/main/MCU/dataLogging/MCU_loggedData_dsPIC33CK_LVMC.slx). The Simulink file comes with a set of data: [Sim_MCU_dataSet.mat](https://github.com/rdelpoux/ctrl-elec/blob/main/MCU/dataLogging/Sim_MCU_dataSet.mat)  to be played, in case your own data are not available. It allows the test of different observers without the need of hardware setup. 
 
 ![](./../../img/dataLogging/Simulinklog.png)
 
@@ -133,7 +133,7 @@ As a result the scope provides the chronograph represented below:
 
 ![](./../../img/dataLogging/SimulationResult.png)
 
-The example provides a sliding mode observer from the litterature **(Utkin2003)**.
+The example provides a sliding mode observer from the literature **(Utkin2003)**.
 
 
 

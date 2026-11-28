@@ -6,11 +6,11 @@
 
 ## 1. Introduction
 
-This document describes the setup requirement for running the proposed Vector Control, including voltage and current saturations and space vector modulation. The example is design alternatively using floating point of fixed point data types depending on the DSC used, taking care to limit calculation time. The example can be used with different motors.
+This document describes the setup requirements for running the proposed Vector Control, including voltage and current saturations and space vector modulation. The example is designed alternatively using floating point or fixed point data types depending on the DSC used, taking care to limit calculation time. The example can be used with different motors.
 
 ## 2. SUGGESTED DEMONSTRATION REQUIREMENTS
 
-The suggested demonstration requirements are available here : [Supported Boards](./../supportedBoard/SupportedBoards.md).
+The suggested demonstration requirements are available here: [Supported Boards](./../supportedBoard/SupportedBoards.md).
 
 The proposed example is proposed for different boards and DSCs:
 
@@ -21,20 +21,20 @@ The proposed example is proposed for different boards and DSCs:
 - [DSPICDEM™ MCLV-2 DEVELOPMENT BOARD ](./../supportedBoard/MCLV2_demoBoard.md)
   - [ATSAME54P20A](https://www.microchip.com/en-us/development-tool/MA320207)
 
-And Both motors: 
+And both motors: 
 
 - [Teknic-2310P motor](https://www.digikey.fr/fr/products/detail/texas-instruments/LVSERVOMTR/5005342) (Recommended)
 - [Hurst Long - AC300022 - with encoder](https://fr.farnell.com/en-FR/microchip/ac300022/bldc-motor-3-phase-w-encoder/dp/1688718)
 
 ### MATLAB Model Required for the Demonstration
 
-- MATLAB model can be cloned or downloaded as zip file from the Github repository ([link](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/vectorControl)).
+- MATLAB model can be cloned or downloaded as a zip file from the GitHub repository ([link](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/vectorControl)).
 
 ## 3. BASIC DEMONSTRATION
 
-Follow the below instructions step-by-step, to set up and run the motor control demo:
+Follow the below instructions step-by-step to set up and run the motor control demo:
 
-1. The model do not require any additional external file such as mfile to run.
+1. The model does not require any additional external file such as mfile to run.
 
 2. Open the Simulink model corresponding to the board and DSC available, ex: MCU_vectorControl_dsPIC33A_LVMC.slx Simulink model
 
@@ -50,24 +50,24 @@ Follow the below instructions step-by-step, to set up and run the motor control 
 
       <img src="./../../img/vectorControl/MotorChoiceGainTunning.png" />
 
-   - Double click on the bloc to open the dialogue window:
+   - Double click on the block to open the dialogue window:
 
-      - For motor choice, predefined motor have been registered, to use another motor, select Custom and enter the parameter directly:
+      - For motor choice, predefined motors have been registered. To use another motor, select Custom and enter the parameters directly:
 
       <img src="./../../img/vectorControl/MotorSelection.png" />
 
-      - For the selected motor, the gain tunning is updated. The damping factor and the time response can be adjusted. (see [FOC control page](https://ctrl-elec.fr/mcu_electric_motor_field_oriented_control_controller.html) for tunning details).
+      - For the selected motor, the gain tuning is updated. The damping factor and the time response can be adjusted. (see [FOC control page](https://ctrl-elec.fr/mcu_electric_motor_field_oriented_control_controller.html) for tuning details).
 
       <img src="./../../img/vectorControl/GainTunning.png" />
 
 
 
 
-5. Click on the double wire icon to highlight timing legend 
+5. Click on the double wire icon to highlight the timing legend 
 
    ![timingLegend](./../../img/vectorControl/iconLegend.png)![timingLegend](./../../img/vectorControl/timingLegend.png)
 
-6. From this Simulink model an MPLAB X project can be  generated, and it can be used to run the PMSM motor on board. 
+6. From this Simulink model, an MPLAB X project can be generated, and it can be used to run the PMSM motor on board. 
 
    To generate the code from the Simulink model, go to the **"MICROCHIP"** tab, and enable the tabs shown in the figure below.
 
@@ -83,7 +83,7 @@ Follow the below instructions step-by-step, to set up and run the motor control 
 
    ![img](./../../img/vectorControl/user_inputs.jpg)
 
-10. How to use this model : 
+10. How to use this model: 
 
 
      1. SW1 : ON/OFF -> Enable or Disable the control
@@ -92,20 +92,20 @@ Follow the below instructions step-by-step, to set up and run the motor control 
 
           1. mode = 0 : Open loop, (**POT1**) apply a reference voltage in the interval  $[0 - V_{\rm max}]$
 
-          2. mode = 1 : Speed Control, (**POT1**) apply a reference speed in the intervel  $[0 - \Omega_{\rm max}]$
+          2. mode = 1 : Speed Control, (**POT1**) apply a reference speed in the interval  $[0 - \Omega_{\rm max}]$
 
-     3. SW3 : dir : pressing the switch reverse the direction (if available)
+     3. SW3 : dir : pressing the switch reverses the direction (if available)
 
 
 ## 5. DATA VISUALIZATION USING PICGUI
 
-The proposed algorithm comes with the possibility to visualize data using PICGUI interface. More details on this section is available on the [Motor Control University - Data Visualization page](https://ctrl-elec.fr/mcu_electric_motor_embeddedCode_datavisu.html). [MPLAB Device Blocks for Simulink](https://www.mathworks.com/matlabcentral/fileexchange/71892) provide a simple but powerful graphical user interface. It allows to send and receive data from the chip using a Serial link.
+The proposed algorithm comes with the possibility to visualize data using PICGUI interface. More details on this section are available on the [Motor Control University - Data Visualization page](https://ctrl-elec.fr/mcu_electric_motor_embeddedCode_datavisu.html). [MPLAB Device Blocks for Simulink](https://www.mathworks.com/matlabcentral/fileexchange/71892) provide a simple but powerful graphical user interface. It allows to send and receive data from the chip using a Serial link.
 
-1. The connection to the PC depends on the used board. Refers to [Supported Boards](./MCU/supportedBoard/SupportedBoards.md). For the [MCS MCLV-48V-300W Development Board](./../supportedBoard/MCLV_48V_300W_demoBoard.md), the Serial Link is directly provided on board by the USB cable used for programming. 
+1. The connection to the PC depends on the used board. Refer to [Supported Boards](./MCU/supportedBoard/SupportedBoards.md). For the [MCS MCLV-48V-300W Development Board](./../supportedBoard/MCLV_48V_300W_demoBoard.md), the Serial Link is directly provided on board by the USB cable used for programming. 
 
    <img src="./../../img/supportedBoards/MCLV_48V_300W/programmer_connection.jpg" alt="programmer_connection" style="zoom:15%;" />
 
-2. On the computer side, once the code has been program on the chip. The **PicGui** interface allows the data visualization. **PicGui** is directly accessible from the microchip banner:
+2. On the computer side, once the code has been programmed on the chip, the **PicGui** interface allows the data visualization. **PicGui** is directly accessible from the Microchip banner:
 
    ![](./../../img/vectorControl/banner.png)
 
@@ -117,22 +117,22 @@ The proposed algorithm comes with the possibility to visualize data using PICGUI
 
 5. To visualize the data, click on button **Start**.
 
-6. For better data visualization, download the mfile *DataVisu.m* from Github repository ([link](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/vectorControl)) and enter the DataVisu in the picgui central windows. 
+6. For better data visualization, download the mfile *DataVisu.m* from GitHub repository ([link](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/vectorControl)) and enter the DataVisu in the picgui central window. 
 
-7. Results should looks like on the figure below:
+7. Results should look like the figure below:
 
    ![](./../../img/vectorControl/DataVisu.png)
 
-8. The window highlight the mode (Voltage/Speed), the measured DC voltage, The Max Voltage according to the chosen SVM and the CPU load.
+8. The window highlights the mode (Voltage/Speed), the measured DC voltage, the Max Voltage according to the chosen SVM and the CPU load.
 
 ## 6. REFERENCES:
 
-For more information, refer to the following documents or links :
+For more information, refer to the following documents or links:
 
-- The FOC algorithm proposed in the exemple is detailled on the [ctrl+elec website](https://www.ctrl-elec.fr)
+- The FOC algorithm proposed in the example is detailed on the [ctrl+elec website](https://www.ctrl-elec.fr)
   - [Motor Control University - Field Oriented Control (FOC)](mcu_electric_motor_field_oriented_control_FOC.html)
   - [Motor Control University - Embedded code implementation](https://ctrl-elec.fr/mcu_electric_motor_embeddedCode_intro.html)
-- Videos about the example can be found on the youTube channel [@ctrl_elec](https://www.youtube.com/@ctrl_elec)
+- Videos about the example can be found on the YouTube channel [@ctrl_elec](https://www.youtube.com/@ctrl_elec)
   - [MCU - Vector Control - Getting Started](https://youtu.be/fAhIvsgS1aM?si=tAoGpcwJagEB3y5x)
-- This Tutorial was inspired by Microchip MPLAB DISCOVER Example :
+- This Tutorial was inspired by Microchip MPLAB DISCOVER Example:
   - [MATLAB-Simulink model for Sensorless FOC control using Sliding mode observer (SMO)](https://mplab-discover.microchip.com/v2/item/com.microchip.code.examples/com.microchip.matlab.project/com.microchip.subcategories.motor-control-and-drive/com.microchip.matlab.project.matlab-mclv-48v-300w-dspic33ck64mc105-foc-smo/1.0.0?view=about)

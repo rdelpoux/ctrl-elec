@@ -4,13 +4,13 @@
 
 ## 1. Introduction
 
-This document describes the setup requirement for running the proposed regional pole placement vector control solution.
+This document describes the setup requirements for running the proposed regional pole placement vector control solution.
 
 ## 2. SUGGESTED DEMONSTRATION REQUIREMENTS
 
 ### 2.1 MATLAB Model Required for the Demonstration
 
-- MATLAB model can be cloned or downloaded as zip file from the Github repository ([link](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/vectorControl)).
+- MATLAB model can be cloned or downloaded as a zip file from the GitHub repository ([link](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/vectorControl)).
 
 ### 2.2 Software Tools Used for Testing the MATLAB/Simulink Model
 
@@ -20,7 +20,7 @@ This document describes the setup requirement for running the proposed regional 
 
 
 
-- [Matlab R2023a](https://fr.mathworks.com/) and [Mplab Device Block for Simulink (v3.50.34b)](https://fr.mathworks.com/matlabcentral/fileexchange/71892-mplab-device-blocks-for-simulink-dspic-pic32-and-sam-mcu)
+- [MATLAB R2023a](https://fr.mathworks.com/) and [MPLAB Device Block for Simulink (v3.50.34b)](https://fr.mathworks.com/matlabcentral/fileexchange/71892-mplab-device-blocks-for-simulink-dspic-pic32-and-sam-mcu)
 
 [<img src="./img/vectorControl/Matlab_Logo.png"/>](https://fr.mathworks.com/)[<img src="./img/vectorControl/mplab-deviceblocksforsimulink-whitebackground.png"/>](https://fr.mathworks.com/matlabcentral/fileexchange/71892-mplab-device-blocks-for-simulink-dspic-pic32-and-sam-mcu)
 
@@ -35,7 +35,7 @@ This document describes the setup requirement for running the proposed regional 
 
 ### 2.3 Hardware Requirements
 
-The demonstration uses a [MCLV-V2](https://www.microchip.com/dsPICDEMMCLV-2DevelopmentBoard866) Motor Control Board with [PIM ATSAME54](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/MA320207) and external Op-Amp 
+The demonstration uses an [MCLV-V2](https://www.microchip.com/dsPICDEMMCLV-2DevelopmentBoard866) Motor Control Board with [PIM ATSAME54](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/MA320207) and external Op-Amp.
 
 <img src="./img/MCLV2.jpg"/>
 
@@ -69,9 +69,9 @@ This section describes hardware setup required for the demonstration.
 
 ## 4. BASIC DEMONSTRATION
 
-Follow the below instructions step-by-step, to set up and run the motor control demo:
+Follow the below instructions step-by-step to set up and run the motor control demo:
 
-1. The model do not require any additional external file such as mfile to run.
+1. The model does not require any additional external file such as mfile to run.
 
 2. Open the MCU_regionalPolePlacementLMI_SAME54_MCLV2.slx Simulink model
 
@@ -79,7 +79,7 @@ Follow the below instructions step-by-step, to set up and run the motor control 
 
    <img src="./img/ModelLMI.png" />
 
-4. From this Simulink model an MPLAB X project can be  generated, and it can be used to run the PMSM motor using LVMCr Board. 
+4. From this Simulink model, an MPLAB X project can be generated, and it can be used to run the PMSM motor using the LVMC Board. 
 
 
 
@@ -93,11 +93,11 @@ Follow the below instructions step-by-step, to set up and run the motor control 
 
 8. After completing the process, the **‘Operation Succeeded’** message will be displayed on the **‘Diagnostics Viewer’**.
 
-9. If the device is successfully programmed, **LED- LD2** will be blinking.
+9. If the device is successfully programmed, **LED LD2** will be blinking.
 
    ![img](./img/SW.jpg)
 
-10. Keep the potentiometer (**POT**) position at the left and wait 1s, for the motor alignement strategy to find the encoder initial position. Then, to start the demo, press the push button **SW2** to start speed mode. 
+10. Keep the potentiometer (**POT**) position at the left and wait 1s, for the motor alignment strategy to find the encoder initial position. Then, to start the demo, press the push button **SW2** to start speed mode. 
 
 11. In this mode, the motor is enabled and a repeating sequence stair is applied as speed reference to the motor, in the interval [100 200] rad/s and changes every second
 
@@ -105,24 +105,24 @@ Follow the below instructions step-by-step, to set up and run the motor control 
 
 ## 5. DATA VISUALIZATION USING PICGUI
 
-The proposed algorithm comes with the possibility to vizualize data using PICGUI interface. More details on this section is available on the [Motor Control University - Data Visualization page](https://ctrl-elec.fr/mcu_electric_motor_embeddedCode_datavisu.html). [MPLAB Device Blocks for Simulink](https://www.mathworks.com/matlabcentral/fileexchange/71892) provide a simple but powerful graphical user interface. It allows to send and receive data from the chip using a Serial link.
+The proposed algorithm comes with the possibility to visualize data using PICGUI interface. More details on this section are available on the [Motor Control University - Data Visualization page](https://ctrl-elec.fr/mcu_electric_motor_embeddedCode_datavisu.html). [MPLAB Device Blocks for Simulink](https://www.mathworks.com/matlabcentral/fileexchange/71892) provide a simple but powerful graphical user interface. It allows to send and receive data from the chip using a Serial link.
 
 1. Connection to the PC
 
-   Although the board has ports to connect a serial link (USB, RS232), in this example we are using an special [FTDI cable](https://www.ftdichip.com/Support/Documents/DataSheets/Cables/DS_C232HD_UART_CABLE.pdf). The USB 2.0 Hi-Speed to UART cable incorporates FTDI’s FT232H USB to UART interface IC device which handles all the USB signalling and protocols.  The cable provides a fast, simple way to connect devices with 3.3 volt digital interfaces to USB. 
+   Although the board has ports to connect a serial link (USB, RS232), in this example we are using a special [FTDI cable](https://www.ftdichip.com/Support/Documents/DataSheets/Cables/DS_C232HD_UART_CABLE.pdf). The USB 2.0 Hi-Speed to UART cable incorporates FTDI’s FT232H USB to UART interface IC device which handles all the USB signalling and protocols.  The cable provides a fast, simple way to connect devices with 3.3 volt digital interfaces to USB. 
    [FTDI cable Driver](https://www.ftdichip.com/Drivers/VCP.htm)
 
    ### <img src="./img/vectorControl/C232HDconnection.png">
 
-   - The TX pin (orange pin 2) must be connected RX pin (mikroBUS A) of the LVMC Board.
-   - The RX pin (yellow pin 3) must be connected TX pin (mikroBUS A) of the LVMC Board.
+   - The TX pin (orange pin 2) must be connected to the RX pin (mikroBUS A) of the LVMC Board.
+   - The RX pin (yellow pin 3) must be connected to the TX pin (mikroBUS A) of the LVMC Board.
    - Do not forget to connect the GND (black pin 10) to the LVMC board.
 
    The pin connection is represented below:
 
    ### ![](./img/Serial.jpg)
 
-2. On the computer side, once the code has been program on the chip. The **PicGui** interface allows the data visualization. **PicGui** is directly accessible from the microchip banner:
+2. On the computer side, once the code has been programmed on the chip, the **PicGui** interface allows the data visualization. **PicGui** is directly accessible from the Microchip banner:
 
    ![](./img/vectorControl/banner.png)
 
@@ -134,22 +134,22 @@ The proposed algorithm comes with the possibility to vizualize data using PICGUI
 
    5. To visualize the data, click on button **Start**.
 
-   6. For better data visualization, download the mfile *DataVisu.m* from Github repository ([link](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/LMIsolver)) and enter the DataVisu in thepicgui central windows. 
+   6. For better data visualization, download the mfile *DataVisu.m* from GitHub repository ([link](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/LMIsolver)) and enter the DataVisu in the picgui central window. 
 
-      Results should looks like on the figure below:
+      Results should look like the figure below:
 
       ![](./img/picgui.png)
 
-      The window highlight the mode, the Decay rate and the computed gains.
+      The window highlights the mode, the Decay rate and the computed gains.
 
 ## 6. REFERENCES:
 
-For more information, refer to the following documents or links :
+For more information, refer to the following documents or links:
 
-- The FOC algorithm proposed in the exemple is detailled on the [ctrl+elec website](https://www.ctrl-elec.fr)
+- The FOC algorithm proposed in the example is detailed on the [ctrl+elec website](https://www.ctrl-elec.fr)
   - [Motor Control University - Field Oriented Control (FOC)](mcu_electric_motor_field_oriented_control_FOC.html)
   - [Motor Control University - Embedded code implementation](https://ctrl-elec.fr/mcu_electric_motor_embeddedCode_intro.html)
-- Videos about the example can be found on the youTube channel [@ctrl_elec](https://www.youtube.com/@ctrl_elec)
+- Videos about the example can be found on the YouTube channel [@ctrl_elec](https://www.youtube.com/@ctrl_elec)
   - [MCU - Vector Control - Getting Started](https://youtu.be/fAhIvsgS1aM?si=tAoGpcwJagEB3y5x)
-- This Tutorial was inspired by Microchip MPLAB DISCOVER Example :
+- This Tutorial was inspired by Microchip MPLAB DISCOVER Example:
   - [MATLAB-Simulink model for Sensorless FOC control using Sliding mode observer (SMO)](https://mplab-discover.microchip.com/v2/item/com.microchip.code.examples/com.microchip.matlab.project/com.microchip.subcategories.motor-control-and-drive/com.microchip.matlab.project.matlab-mclv-48v-300w-dspic33ck64mc105-foc-smo/1.0.0?view=about)

@@ -6,9 +6,9 @@
 
 ## 1. Introduction 
 
-This document describes software and hardware required to use the proposed examples in the repository. 
+This document describes the software and hardware required to use the proposed examples in the repository. 
 
-In this repository, all Simulink examples files are named in the same way as :
+In this repository, all Simulink example files are named in the same way as:
 
 ```matlab
 MCU_example_DSC_demoBoard.slx
@@ -16,16 +16,16 @@ MCU_example_DSC_demoBoard.slx
 
 where
 
-- **example** describes the control algorithm developed in the example :
+- **example** describes the control algorithm developed in the example:
   - [vectorControl](./vectorControl/README.md)
   - [fieldWeakening](./fieldWeakening/README.md)
   - [regionalPolePlacementLMI](./LMIsolver/README.md)
   - ...
-- **DSC** describes the DSC used for the demonstration. The examples in this repository uses alternatively
+- **DSC** describes the DSC used for the demonstration. The examples in this repository use alternatively
   - [dsPIC33AK128MC106](https://www.microchip.com/en-us/development-tool/EV68M17A)
   - [dsPIC33CK256MP508](https://www.microchip.com/en-us/development-tool/ev62p66a)
   - [ATSAME54P20A](https://www.microchip.com/en-us/development-tool/MA320207)
-- **demoBoard** describes the demonstration board used for the exemple. Three boards are used in the repository : 
+- **demoBoard** describes the demonstration board used for the example. Three boards are used in the repository: 
   - [MCS MCLV-48V-300W Development Board](https://www.microchip.com/en-us/development-tool/ev18h47a)
   - [DSPIC33CK LOW VOLTAGE MOTOR CONTROL (LVMC) DEVELOPMENT BOARD](https://www.microchip.com/en-us/development-tool/DM330031)
   - [DSPICDEM™ MCLV-2 DEVELOPMENT BOARD ](https://www.microchip.com/en-us/development-tool/dm330021-2)
@@ -34,7 +34,7 @@ where
 
 ### 2.1 MATLAB Model Required for the Demonstration
 
-- MATLAB model can be cloned or downloaded as zip file from the Github repository ([link](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/vectorControl)).
+- The MATLAB model can be cloned or downloaded as a zip file from the GitHub repository ([link](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/vectorControl)).
 
 ### 2.2 Software Tools Used for Testing the MATLAB/Simulink Model
 
@@ -44,7 +44,7 @@ where
 
 
 
-- [Matlab R2023a](https://fr.mathworks.com/) and [Mplab Device Block for Simulink (v3.50.34b)](https://fr.mathworks.com/matlabcentral/fileexchange/71892-mplab-device-blocks-for-simulink-dspic-pic32-and-sam-mcu)
+- [MATLAB R2023a](https://fr.mathworks.com/) and [MPLAB Device Block for Simulink (v3.50.34b)](https://fr.mathworks.com/matlabcentral/fileexchange/71892-mplab-device-blocks-for-simulink-dspic-pic32-and-sam-mcu)
 
 [<img src="./../../img/general/Matlab_Logo.png"/>](https://fr.mathworks.com/)[<img src="./../../img/general/mplab-deviceblocksforsimulink-whitebackground.png"/>](https://fr.mathworks.com/matlabcentral/fileexchange/71892-mplab-device-blocks-for-simulink-dspic-pic32-and-sam-mcu)
 
@@ -70,11 +70,11 @@ The proposed examples can be used with different motors, including
 
 <img src="/home/rdelpoux/Documents/Travail/Recherche/Moteurs/ctrl-elec/github/ctrl-elec/img/vectorControl/Hurst.jpg" />
 
-Note that the Hurst Long do not provide encoder index and require an algorithm for initialization of the encoder. 
+Note that the Hurst Long does not provide an encoder index and requires an algorithm for initialization of the encoder. 
 
 ## 2.4 DSC
 
-- The examples in this repository uses alternatively
+- The examples in this repository use alternatively
 
   - [dsPIC33AK128MC106](https://www.microchip.com/en-us/development-tool/EV68M17A)
 
@@ -94,17 +94,17 @@ Note that the Hurst Long do not provide encoder index and require an algorithm f
 
   ![](./../../img/supportedBoards/220920-mc16-photo-ev18h47a-angle-transparent.png)
 
-  - The connections and use of the board for the various examples is given here: [MCLV_48V_300W_demoBoard.md](./MCLV_48V_300W_demoBoard.md)
+  - The connections and use of the board for the various examples are given here: [MCLV_48V_300W_demoBoard.md](./MCLV_48V_300W_demoBoard.md)
 
 - [DSPIC33CK LOW VOLTAGE MOTOR CONTROL (LVMC) DEVELOPMENT BOARD](https://www.microchip.com/en-us/development-tool/DM330031)
 
   ![](./../../img/vectorControl/3182-dm330031.jpg)
 
-  - The connections and use of the board for the various examples is given here: [LVMC_demoBoard.md](./LVMC_demoBoard.md)
+  - The connections and use of the board for the various examples are given here: [LVMC_demoBoard.md](./LVMC_demoBoard.md)
 
 - [DSPICDEM™ MCLV-2 DEVELOPMENT BOARD ](https://www.microchip.com/en-us/development-tool/dm330021-2)
 
   ![](./../../img/supportedBoards/F7989578-01.png)
 
-  - The connections and use of the board for the various examples is given here: [MCLV2_demoBoard.md](./MCLV2_demoBoard.md)
+  - The connections and use of the board for the various examples are given here: [MCLV2_demoBoard.md](./MCLV2_demoBoard.md)
 
