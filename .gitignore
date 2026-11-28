@@ -13,3 +13,14 @@
 *.slxc
 *.tlc
 
+
+# Simulink / MPLAB build artefacts and autosaves
+slprj/
+queuelogs/
+*.autosave
+*.slx.original
+*.slx.r2023b
+*.elf
+*.elf.lst
+*.hex
+*.mat
