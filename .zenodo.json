@@ -50,5 +50,7 @@
       "resource_type": "software",
       "scheme": "url"
     }
-  ]
+  ],
+  "version": "2.0.1",
+  "publication_date": "2026-11-29"
 }

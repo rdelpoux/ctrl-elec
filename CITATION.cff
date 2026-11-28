@@ -13,7 +13,8 @@ authors:
 url: "https://ctrl-elec.fr"
 repository-code: "https://github.com/rdelpoux/ctrl-elec"
 license: GPL-3.0
-date-released: 2023-09-19
+version: 2.0.1
+date-released: 2026-11-29
 doi: 10.5281/zenodo.24636948
 keywords:
   - PMSM
